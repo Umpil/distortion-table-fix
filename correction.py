@@ -80,9 +80,9 @@ def correct_distortion(image_path: str,
     if output_path is None:
         base, ext = os.path.splitext(image_path)
         output_path = f"{base}_corrected_{scaling_mode.value}{ext}"
-        print(f"Сохранено: {output_path}")
 
     cv2.imwrite(output_path, corrected)
+    print(f"Сохранено: {output_path}")
     return corrected
 
 
